@@ -187,6 +187,10 @@ html:not(.js) .ctl[data-step] { display: none }
 .browser-view { display: block; aspect-ratio: 16 / 10; overflow: hidden }
 .browser-view img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; transition: object-position 1.2s ease }
 .browser-hint { display: none; margin-left: auto }
+.featured-title { display: grid; gap: 8px; min-width: 0 }
+.featured-title h2 { font: 700 clamp(2rem, 4.8vw, 3.5rem)/1 var(--font-display); letter-spacing: -.035em; text-wrap: balance }
+.featured-player { width: 100%; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 10px; background: #000 }
+.featured-player iframe { display: block; width: 100%; height: 100%; border: 0 }
 @media (min-width: 960px) { .extra { grid-template-columns: minmax(0, 4fr) minmax(0, 7fr) } }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .browser:hover img, .browser:focus-visible img { object-position: 50% 100%; transition: object-position 18s linear }
@@ -223,6 +227,7 @@ html:not(.js) .ctl[data-step] { display: none }
   <nav class="wrap" aria-label="Sections of this page">
     <div class="strip-inner">
       <a class="seg" href="#intro" aria-label="Intro"><span>Intro</span></a>
+      <a class="seg" href="#featured-video" aria-label="Featured videography"><span>Featured video</span></a>
       <a class="seg" href="#simplihom" aria-label="simpliHŌM Real Estate"><span>simpliHŌM</span></a>
       <a class="seg" href="#safe-house" aria-label="Nashville Safe House"><span>The Safe House</span></a>
       <a class="seg" href="#aquarium-co-op" aria-label="Aquarium Co-Op"><span>Aquarium Co-Op</span></a>
@@ -254,8 +259,9 @@ html:not(.js) .ctl[data-step] { display: none }
       </div>
 
       <nav class="index" aria-label="Clients on this page">
-        <p class="index-label">On this page: 4 clients, 27 videos, ready to play</p>
+        <p class="index-label">On this page: 5 clients, 28 videos, ready to play</p>
         <ul>
+          <li><a href="#featured-video"><img src="https://i.ytimg.com/vi/1ijPyyrTvqc/mqdefault.jpg" alt="" width="44" height="44" style="object-fit:cover"><span><span class="index-name">World Wide Corals</span><span class="index-role">Videographer</span></span><span class="index-count">1 video</span></a></li>
           <li><a href="#simplihom"><img src="images/SH-logo.jpg" alt="" width="44" height="44"><span><span class="index-name">simpliHŌM Real Estate</span><span class="index-role">Marketing Manager</span></span><span class="index-count">9 videos</span></a></li>
           <li><a href="#safe-house"><img src="images/NSH-Logo.jpg" alt="" width="44" height="44"><span><span class="index-name">Nashville Safe House</span><span class="index-role">Digital Content Manager</span></span><span class="index-count">6 videos + site</span></a></li>
           <li><a href="#aquarium-co-op"><img src="images/ACO-Logo.jpg" alt="" width="44" height="44"><span><span class="index-name">Aquarium Co-Op</span><span class="index-role">Freelance Video Editor</span></span><span class="index-count">6 videos</span></a></li>
@@ -279,6 +285,24 @@ html:not(.js) .ctl[data-step] { display: none }
     Then update the "1 / 8" count and the queue label for that client.
   -->
   <div id="work">
+
+    <section class="client" id="featured-video">
+      <div class="wrap client-inner">
+        <header class="client-head">
+          <div class="featured-title">
+            <p class="kicker">World Wide Corals · Videographer</p>
+            <h2>Installing a 400 Gallon In-Wall Custom Reef Aquarium</h2>
+          </div>
+          <div class="client-say">
+            <p class="client-blurb">Videographer for this multi-day custom aquarium installation in Gallatin, Tennessee, documenting the build from demolition through final equipment setup.</p>
+            <a class="btn" href="https://www.youtube.com/watch?v=1ijPyyrTvqc" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
+          </div>
+        </header>
+        <div class="featured-player">
+          <iframe src="https://www.youtube-nocookie.com/embed/1ijPyyrTvqc?rel=0&amp;controls=1&amp;playsinline=1" title="Installing a 400 Gallon In-Wall Custom Reef Aquarium | Gallatin, Tennessee" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
 
     <!-- ============ simpliHŌM ============ -->
     <section class="client" id="simplihom">
